@@ -4,7 +4,7 @@ An original arcade kart racer by **Human Error Studios**: hop into a powerslide,
 
 ## Download and play
 
-1. Open **[Releases](../../releases/latest)** and download `TideCupRacing-2026-12-19.zip`.
+1. Open **[Releases](../../releases/latest)** and download the newest `TideCupRacing-....zip`.
 2. Right-click the zip, choose **Extract All**, and pick a folder.
 3. Open the extracted `TideCupRacing` folder and double-click **TideCupRacing.exe**.
 4. If Windows shows "Windows protected your PC" (SmartScreen), click **More info**, then **Run anyway**. The game isn't code-signed yet, so Windows doesn't recognise it.
